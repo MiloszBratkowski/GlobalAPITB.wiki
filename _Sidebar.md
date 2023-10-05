@@ -5,13 +5,13 @@
 [**Commands and permissions**](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Commands-&-permissions)
 
 **Modules:**
-* Global Network
+* [Global Network](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Global-Network)
 * Server Functions
 * Text Formatter
 
 **API:** 
 * Get API
 * Modules:
-  * Global Network
+  * [Global Network](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Global-Network/#api)
   * Server Functions
   * Text Formatter
