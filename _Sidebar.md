@@ -1,4 +1,4 @@
-#  GlobalAPITB WIKI
+# GlobalAPITB WIKI
 
 **Main page**
 
