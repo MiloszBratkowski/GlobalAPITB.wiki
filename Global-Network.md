@@ -11,7 +11,9 @@ data will be sent to these addresses.
 - /gapi module global_network help - display module commands.
 
 # Configuration
-Open module configuration file (/plugins/GlobalAPITB/modules/global_network.yml), there are 2 main options.
+Firstly enable module in */plugins/GlobalAPITB/config.yml* and execute /gapi reload.
+
+Open module configuration file (*/plugins/GlobalAPITB/modules/global_network.yml*), there are 2 main options.
 
 **1. Type port for server client.**
 
@@ -24,8 +26,13 @@ It can be your server's port multipled by 2 or increased by 1000.
 
 **2. List all servers.**
 
-Pattern for assigning a server to a server list: name@host:port. Name can be custom - thare is a label to use in plugins. If any my plugin (with TB suffix) use this feature it require using server names in its config, not hosts and ports.
+Pattern for assigning a server to a server list: name@host:port. Name can be custom - there is a label to use in plugins. If any my plugin (with TB suffix) use this feature it require using server names in its config, not hosts and ports.
 
 `server_list:`
 
 `  - lobby@localhost:30002`
+
+After configuration, execute /gapi module global_network reload. For testing connections you can run /gapi module global_network test, but tester shows CONNECTED only when destination server is running and plugin with enabled module on it is configured and run.
+
+
+## API
