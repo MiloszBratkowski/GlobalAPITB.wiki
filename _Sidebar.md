@@ -1,8 +1,8 @@
-# GlobalAPITB WIKI
+# [GlobalAPITB WIKI](https://github.com/MiloszBratkowski/GlobalAPITB/wiki)
 
-**Main page**
+[**Main page**](https://github.com/MiloszBratkowski/GlobalAPITB/wiki)
 
-**Commands and permissions**
+[**Commands and permissions**](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Commands-&-permissions)
 
 **Modules:**
 * Global Network
