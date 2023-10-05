@@ -1,3 +1,5 @@
+#  GlobalAPITB WIKI
+
 **Main page**
 
 **Commands and permissions**
