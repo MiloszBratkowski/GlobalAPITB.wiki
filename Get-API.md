@@ -15,7 +15,7 @@ To use module you have to get it instance, eg.:
 
 `GlobalNetwork globalNetwork = api.getGlobalNetworkModule();`
 
-Modules methods are explained on module page. If module isn't exists or in't enabled, this method return null.
+Modules methods are explained on module page. If module isn't exists or isn't enabled, this method return null.
 ***
 To check if module is enabled use first method with enum of module, eg.:
 
