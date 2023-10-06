@@ -10,7 +10,7 @@
 * Text Formatter
 
 **API:** 
-* Get API
+* [Get API](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/API)
 * Modules:
   * [Global Network](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Global-Network/#api)
   * Server Functions
