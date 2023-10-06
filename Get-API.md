@@ -15,13 +15,13 @@ To use module you have to get it instance, eg.:
 
 `GlobalNetwork globalNetwork = api.getGlobalNetworkModule();`
 
-Modules methods are explained on module page.
+Modules methods are explained on module page. If module isn't exists or in't enabled, this method return null.
 ***
 To check if module is enabled use first method with enum of module, eg.:
 
 `boolean enabled = api.isModuleEnabled(Module.GLOBAL_NETWORK);`
 ***
-To get all modules as String List use:
+To get all enabled modules as String List use:
 
 `List<String> list = api.getAllModules();`
 
