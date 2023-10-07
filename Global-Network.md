@@ -46,7 +46,7 @@ API module methods:
 | api.getReceiver()| ReceiverModule | Get receiver instance, it gets sent datas from other servers.  |  
 
 ***
-**1.Sending data**
+**1. Sending data**
 
 Data is sent via a method `sendData(DataPacket, ServerReceiver)` in the module. As method arguments, you must provide data as DataPacket and the target server as ServerReceiver.
 
@@ -79,6 +79,28 @@ for (String serverName : ServerReceiver.getRegisteredServers()) {
       module.getSender().sendData(data, server);
 }
 ````
+
+
+**2. Receiving data**
+
+Receiving data is very simple and is done by the ReceiverListener, which should be added via the `addReceiver(ReceiverListener)` method in the instance of the ReceiverModule class.
+
+First, create a class that implements the listener and do anything with your packet, eg.:
+
+````
+public class MyPackets implements ReceiverListener {
+    @Override
+    public void receivePacketEvent(DataPacket data) {
+        if (data.getLabel().equals("broadcast")) {
+            String message = (String) data.getData(); 
+            Bukkit.broadcastMessage(message);
+        }
+    }
+}
+````
+
+Finally register your class with listener by `addListener()` method in ReceiverModule, eg.:
+
 ````
 
 
