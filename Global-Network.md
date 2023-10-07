@@ -36,12 +36,50 @@ After configuration, execute /gapi module global_network reload. For testing con
 
 
 ## API
-if you don't have api yet, go to [et API](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Get-API).
+if you don't have api yet, go to [Get API](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Get-API).
 
 ***
 API module methods:
 | Method           | Returning value| Description                                                    |
-|------------------|----------------|----------------------------------------------------------------|
-| api.getReceiver()| ServerReceiver | Get receiver instance, it gets sent datas from other servers.  |    
-| api.getSender()  | ServerSender   |  Get sender instance, it sends datas to other servers.         |
+|------------------|----------------|----------------------------------------------------------------|  
+| api.getSender()  | SenderModule   |  Get sender instance, it sends datas to other servers.         |
+| api.getReceiver()| ReceiverModule | Get receiver instance, it gets sent datas from other servers.  |  
+
 ***
+**1.Sending data**
+
+Data is sent via a method `sendData(DataPacket, ServerReceiver)` in the module. As method arguments, you must provide data as DataPacket and the target server as ServerReceiver.
+
+To create a DataPacket use `DataPacket(JavaPlugin, String, Object)`, first argument is your plugin, second one is custom label for data, last one is your data as Object (must be Serializable!), you can send instance of your class, eg.: 
+
+`DataPacket data = new DataPacket(plugin, "broadcast", "SERVER IS SHUTTING DOWN");`
+
+Each package must have a target server. To select the target server, use the static method `getServerReceiver(String)` in the ServerReceiver class. As the name, enter the server name defined in the plugin configuration file. Eg.:
+
+`ServerReceiver server = ServerReceiver.getServerReceiver("lobby");`
+
+To send created data to selected server use `sendData(DataPacket, ServerReceiver)` in SenderModule instance `api.getSender()`.
+
+Sample fully working code:
+
+````
+GlobalAPITBManager api = GlobalAPITB.getAPI();
+GlobalNetwork module = api.getGlobalNetworkModule();
+
+DataPacket data = new DataPacket(this, "broadcast", "ADMIN HAS JOINED!");
+ServerReceiver server = ServerReceiver.getServerReceiver("lobby");
+        
+module.getSender().sendData(data, server);
+````
+
+To send data to all assigned servers use `ServerReceiver.getRegisteredServers()`, eg.:
+````
+for (String serverName : ServerReceiver.getRegisteredServers()) {
+      ServerReceiver server = ServerReceiver.getServerReceiver(serverName);
+      module.getSender().sendData(data, server);
+}
+````
+````
+
+
+
