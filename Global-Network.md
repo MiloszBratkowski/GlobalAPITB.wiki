@@ -46,7 +46,7 @@ API module methods:
 | api.getReceiver()| ReceiverModule | Get receiver instance, it gets sent datas from other servers.  |  
 
 ***
-**1. Sending data**
+### **1. Sending data**
 
 Data is sent via a method `sendData(DataPacket, ServerReceiver)` in the module. As method arguments, you must provide data as DataPacket and the target server as ServerReceiver.
 
@@ -81,7 +81,7 @@ for (String serverName : ServerReceiver.getRegisteredServers()) {
 ````
 
 
-**2. Receiving data**
+### **2. Receiving data**
 
 Receiving data is very simple and is done by the ReceiverListener, which should be added via the `addReceiver(ReceiverListener)` method in the instance of the ReceiverModule class.
 
@@ -91,9 +91,11 @@ First, create a class that implements the listener and do anything with your pac
 public class MyPackets implements ReceiverListener {
     @Override
     public void receivePacketEvent(DataPacket data) {
-        if (data.getLabel().equals("broadcast")) {
-            String message = (String) data.getData(); 
-            Bukkit.broadcastMessage(message);
+        if (data.getPlugin().equals(MyPlugin.getInstance())) {
+            if (data.getLabel().equals("broadcast")) {
+                String message = (String) data.getData();
+                Bukkit.broadcastMessage(message);
+            }
         }
     }
 }
@@ -102,6 +104,12 @@ public class MyPackets implements ReceiverListener {
 Finally register your class with listener by `addListener()` method in ReceiverModule, eg.:
 
 ````
+GlobalAPITBManager api = GlobalAPITB.getAPI();
+GlobalNetwork module = api.getGlobalNetworkModule();
 
+ReceiverListener listener = new MyPackets();
+
+module.getReceiver().addListener(listener);
+````
 
 
