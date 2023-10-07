@@ -36,14 +36,18 @@ After configuration, execute /gapi module global_network reload. For testing con
 
 
 # API
-if you don't have api yet, go to [Get API](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Get-API).
+If you don't have api yet, go to [Get API](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Get-API).
+
+Get module:
+
+`GlobalNetwork module = api.getGlobalNetworkModule();`
 
 ***
 API module methods:
-| Method           | Returning value| Description                                                    |
-|------------------|----------------|----------------------------------------------------------------|  
-| api.getSender()  | SenderModule   |  Get sender instance, it sends datas to other servers.         |
-| api.getReceiver()| ReceiverModule | Get receiver instance, it gets sent datas from other servers.  |  
+| Method              | Returning value| Description                                                    |
+|---------------------|----------------|----------------------------------------------------------------|  
+| module.getSender()  | SenderModule   |  Get sender instance, it sends datas to other servers.         |
+| module.getReceiver()| ReceiverModule | Get receiver instance, it gets sent datas from other servers.  |  
 
 ***
 ### **1. Sending data**
