@@ -34,15 +34,34 @@ storage:
 ```
 
 # API
-if you don't have api yet, go to [Get API](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Get-API).
+If you don't have api yet, go to [Get API](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Get-API).
+
+Get module:
+
+`GlobalNetwork module = api.getGlobalNetworkModule();`
+***
+API module get submodule:
+| Method                    | Returning value| Description                                             |
+|---------------------------|----------------|---------------------------------------------------------|  
+| module.getPlayerManager() | PlayerManager  | Get instance of manager, where all players are placed   |  
+| module.getBasicMethods()  | BasicMethods   |  Get instance with basic methods                        |
+| module.getServerMethods() | ServerMethods  | Get instance with server methods                        |  
 
 ***
-API get su:
-| Method           | Returning value| Description                                                    |
-|------------------|----------------|----------------------------------------------------------------|  
-| api.getSender()  | SenderModule   |  Get sender instance, it sends datas to other servers.         |
-| api.getReceiver()| ReceiverModule | Get receiver instance, it gets sent datas from other servers.  |  
+### PlayerManager
 
-***
+Get subomodule:
+
+`PlayerManager playerManager = getPlayerManager();`
+
+Methods : 
+| Method                    | Returning value| Description                                             |
+|---------------------------|----------------|---------------------------------------------------------|  
+| playerManager.getPlayerData(String) | PlayerData| Get instance of manager, where all players are placed   |  
+| playerManager.registerPlayerData(String, String) | PlayerData| Get instance of manager, where all players are placed   |  
+| playerManager.unregisterPlayerData(String) | void| Get instance of manager, where all players are placed   |  
+| playerManager.downloadPlayerData(String, String) | void| Get instance of manager, where all players are placed   |  
+| playerManager.updatePlayerData(String, String)  | void|  Get instance with basic methods                        |
+| playerManager.deletePlayerData(String, String) | void| Get instance with server methods                        |  
 
 
