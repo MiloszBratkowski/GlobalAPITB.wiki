@@ -35,7 +35,7 @@ Pattern for assigning a server to a server list: name@host:port. Name can be cus
 After configuration, execute /gapi module global_network reload. For testing connections you can run /gapi module global_network test, but tester shows CONNECTED only when destination server is running and plugin with enabled module on it is configured and run.
 
 
-## API
+# API
 if you don't have api yet, go to [Get API](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Get-API).
 
 ***
