@@ -36,7 +36,7 @@ After configuration, execute /gapi module global_network reload. For testing con
 
 
 ## API
-if you don't have api yet, go to (Get API)[https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Get-API].
+if you don't have api yet, go to [et API](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Get-API).
 
 ***
 API module methods:
