@@ -20,7 +20,7 @@ Open module configuration file (*/plugins/GlobalAPITB/modules/global_network.yml
 ATTENTION! PORTS MUST BE FREE, I.E. NO SERVICES CAN USE THESE PORTS - THEY ARE RESERVED ONLY FOR COMMUNICATION VIA THIS PLUGIN.
 THIS MEANS THAT YOU CANNOT ASSIGN A PORT HERE, E.G. YOUR SERVER.
 
-It can be your server's port multipled by 2 or increased by 1000.
+It can be for eg.: your server's port multipled by 2 or increased by 1000.
 
 `global_network_server_port: 30001`
 
@@ -36,3 +36,12 @@ After configuration, execute /gapi module global_network reload. For testing con
 
 
 ## API
+if you don't have api yet, go to (Get API)[https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Get-API].
+
+***
+API module methods:
+| Method           | Returning value| Description                                                    |
+|------------------|----------------|----------------------------------------------------------------|
+| api.getReceiver()| ServerReceiver | Get receiver instance, it gets sent datas from other servers.  |    
+| api.getSender()  | ServerSender   |  Get sender instance, it sends datas to other servers.         |
+***
