@@ -40,7 +40,7 @@ Get module:
 
 `GlobalNetwork module = api.getGlobalNetworkModule();`
 ***
-API module get submodule:
+Getting submodule:
 | Method                    | Returning value| Description                                             |
 |---------------------------|----------------|---------------------------------------------------------|  
 | module.getPlayerManager() | PlayerManager  | Get instance of manager, where all players are placed   |  
