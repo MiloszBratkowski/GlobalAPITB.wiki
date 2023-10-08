@@ -64,4 +64,6 @@ Methods :
 | playerManager.updatePlayerData(String, String)  | void|  Get instance with basic methods                        |
 | playerManager.deletePlayerData(String, String) | void| Get instance with server methods                        |  
 
+To register playerData use `registerPlayerData(String, String)`, as Strings type first: player uuid, second: player nickname. If player can be OfflinePlayer, you can use `registerPlayerData(OfflinePlayer)`. After register PlayerData is only on your server, there isn't in database.
+
 
