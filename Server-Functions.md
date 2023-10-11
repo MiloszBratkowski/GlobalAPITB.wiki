@@ -37,7 +37,7 @@ storage:
 If you don't have api yet, go to [Get API](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Get-API).
 
 Get module:\
-`GlobalNetwork module = api.getGlobalNetworkModule();`
+`ServerFunctions module = api.getServerFunctionsModule();`
 ***
 Getting submodule:
 | Method                    | Returning value| Description                                             |
@@ -114,4 +114,14 @@ PlayerData handling methods:
 
 Simple code adding player's join time:
 ```
+GlobalAPITBManager api = GlobalAPITB.getAPI();
+        
+ServerFunctions module = api.getServerFunctionsModule();
+PlayerManager playerManager = module.getPlayerManager();
+        
+playerManager.downloadPlayerData("a31bb745-a40c-37d1-9bd7-901744c2ee35", "Adamson");
+PlayerData data = playerManager.getPlayerData("a31bb745-a40c-37d1-9bd7-901744c2ee35", "Adamson");
+data.addJoinTime(600000);
+        
+playerManager.updatePlayerData("a31bb745-a40c-37d1-9bd7-901744c2ee35", "Adamson");
 ```
