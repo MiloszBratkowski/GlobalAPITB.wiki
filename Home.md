@@ -7,7 +7,7 @@ where more complex systems are required.
 
 Basic informations (main command, permission, module list) are in the [README](https://github.com/MiloszBratkowski/GlobalAPITB).
 
-# [GlobalAPITB WIKI](https://github.com/MiloszBratkowski/GlobalAPITB/wiki)
+## Contents:
 
 [**Main page**](https://github.com/MiloszBratkowski/GlobalAPITB/wiki)
 
