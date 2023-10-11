@@ -49,7 +49,7 @@ Getting submodule:
 ***
 ### PlayerManager
 
-Get subomodule:\
+Get submodule:\
 `PlayerManager playerManager = module.getPlayerManager();`
 
 Methods : 
@@ -125,3 +125,48 @@ data.addJoinTime(600000);
         
 playerManager.updatePlayerData("a31bb745-a40c-37d1-9bd7-901744c2ee35", "Adamson");
 ```
+
+***
+### BasicMethods
+
+Get submodule:\
+`BasicMethods basicMethods = module.getBasicMethods();`
+
+Methods : 
+| Method                         | Returning value| Description                 |
+|--------------------------------|----------------|-----------------------------|  
+| basicMethods.isInteger(String) | boolean        | Check if String is integer  |  
+
+Method `isInteger(String)` full code example:
+```
+GlobalAPITBManager api = GlobalAPITB.getAPI();
+
+ServerFunctions module = api.getServerFunctionsModule();
+BasicMethods basicMethods = module.getBasicMethods();
+
+if (basicMethods.isInteger("123")) {
+   Bukkit.getLogger().info("This is a number!");
+}
+```
+
+***
+### ServerMethods
+
+Get submodule:\
+`ServerMethods serverMethods = module.getServerMethods();`
+
+Methods : 
+| Method                       | Returning value| Description                                                     |
+|------------------------------|----------------|-----------------------------------------------------------------|  
+| serverMethods.getAnyPlayer() | Player         | Returns online player (if no one is on the server, returns null)|  
+
+Method `getAnyPlayer()` full code example:
+```
+GlobalAPITBManager api = GlobalAPITB.getAPI();
+
+ServerFunctions module = api.getServerFunctionsModule();
+ServerMethods serverMethods = module.getServerMethods();
+
+Player player = serverMethods.getAnyPlayer();
+```
+
