@@ -12,6 +12,11 @@
 **API:** 
 * [Get API](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Get-API)
 * Modules:
-  * [Global Network](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Global-Network/#api)
-  * [Server Functions](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Server-Functions/#api)
+  * [Global Network](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Global-Network/#api):
+    * [sendingdata](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Global-Network/#1-sending-data) 
+    * [receiving data](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Global-Network/#2-receiving-data) 
+  * [Server Functions](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Server-Functions/#api):
+    * [PlayerManager](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Server-Functions/#playermanager)
+    * [BasicMethods](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Server-Functions/#basicmethods)
+    * [ServerMethods](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Server-Functions/#servermethods)
   * Text Formatter
