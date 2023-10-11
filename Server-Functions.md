@@ -64,8 +64,12 @@ Methods :
 | playerManager.updatePlayerData(String, String)  | void|  Get instance with basic methods                        |
 | playerManager.deletePlayerData(String, String) | void| Get instance with server methods                        |  
 
-To register playerData use `registerPlayerData(String, String)`, as Strings type first: player uuid, second: player nickname. If player can be OfflinePlayer, you can use `registerPlayerData(OfflinePlayer)`. After register PlayerData is only on your server, there isn't in database. Best method to register PlayerData is `downloadPlayerData(String, String)`.
+To get PlayerData use `getPlayerData(String, String)`, when PlayerData has not been registered before, this function will return null. Editing player data is described below. This plugin automatically downloads player data from the database upon entering the server and registers PlayerData on the server (additionally, it updates the data of the player's last entry to the server and adds the next entry to the counter).
 
-`unregisterPlayerData(String)` is deleting PlayerData (only on server).
+The preferred way of registering a player is via the `downloadPlayerData(String, String)` function. This function registers PlayerData if it has not been previously registered, then retrieves the data from the database (when there is no data in the database yet, it creates a new record). This is the best option for creating PlayerData. This function should be used whenever you want to update PlayerData with data from the database, which is 99% of cases before using `getPlayerData(String, String)`.
 
-`downloadPlayerData(String, String)` is best option to register/get from db/insert to db PlayerData. If PlayerData in't registered this function is registering there, then getting datas from db, if isn't exists insert new PlayerData to db.
+If you just want to register PlayerData on the server, use `registerPlayerData(String, String)`. However, if you want to unregister PlayerData, use `unregisterPlayerData(String, String)`. These functions do not interfere with the database, i.e. after using `registerPlayerData(String, String)` the data will be default (they will not be downloaded from the database), and `unregisterPlayerData(String, String)` will delete PlayerData only from the server, not from the database.
+
+To update the data in the database based on the PlayerData on the server, use `updatePlayerData(String, String)`. This should always be done after editing PlayerData on the server, so that the database always has up-to-date data.
+
+If you want to delete PlayerData on the server and in the database, use `deletePlayerData(String, String)`, remember it is irreversible!
