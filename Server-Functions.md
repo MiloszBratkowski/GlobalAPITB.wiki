@@ -50,7 +50,7 @@ Getting submodule:
 ### PlayerManager
 
 Get subomodule:\
-`PlayerManager playerManager = getPlayerManager();`
+`PlayerManager playerManager = module.getPlayerManager();`
 
 Methods : 
 | Method                    | Returning value| Description                                             |
