@@ -97,7 +97,7 @@ If you want to delete PlayerData on the server and in the database, use `deleteP
 ```
 playerManager.deletePlayerData("a31bb745-a40c-37d1-9bd7-901744c2ee35", "Adamson");
 ```
-
+\
 After registering and downloading PlayerData `PlayerData data = playerManager.getPlayerData(myPlayer)`, you can edit the data.\
 PlayerData handling methods:
 |        Getter           |      Setter/adder      | Description                               |
@@ -111,7 +111,7 @@ PlayerData handling methods:
 | data.getNickname()      |                        | Get nickname of player                    |  
 | data.getUuid()          |                        |  Get UUID of player                       |
 
-
+\
 Simple code adding player's join time:
 ```
 GlobalAPITBManager api = GlobalAPITB.getAPI();
