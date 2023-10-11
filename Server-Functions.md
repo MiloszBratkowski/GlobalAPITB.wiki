@@ -111,3 +111,7 @@ PlayerData handling methods:
 | data.getNickname()      |                        | Get nickname of player                    |  
 | data.getUuid()          |                        |  Get UUID of player                       |
 
+
+Simple code adding player's join time:
+```
+```
