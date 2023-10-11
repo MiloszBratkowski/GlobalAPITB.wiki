@@ -97,3 +97,17 @@ If you want to delete PlayerData on the server and in the database, use `deleteP
 ```
 playerManager.deletePlayerData("a31bb745-a40c-37d1-9bd7-901744c2ee35", "Adamson");
 ```
+
+After registering and downloading PlayerData `PlayerData data = playerManager.getPlayerData(myPlayer)`, you can edit the data.\
+PlayerData handling methods:
+|        Getter           |      Setter/adder      | Description                               |
+|-------------------------|------------------------|-------------------------------------------|  
+| data.getJoinTime()      | data.addJoinTime(long) | Get/add player's join time in seconds     |  
+| data.getLastJoin()      | data.setLastJoin(Date) | Get/set last join date                    |  
+| data.getFirstJoin()     | data.setFirstJoin(Date)| Get/set first join date                   |  
+| data.getJoinCount()     | data.addJoinCount(int) | Get/add number of joins                   |  
+| data.isOnline()         |                        | Check if player is online                 |  
+| data.getOfflinePlayer() |                        | Get player as OfflinePlayer (can be null) |  
+| data.getNickname()      |                        | Get nickname of player                    |  
+| data.getUuid()          |                        |  Get UUID of player                       |
+
