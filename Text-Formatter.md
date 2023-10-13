@@ -73,3 +73,14 @@ String colored = colorFormatter.addColors(message);
         
 String rawMessage = colorFormatter.removeAllColors(colored);
 ```
+
+To get Java Color by color name use `getColor(String)`. Example:
+```
+GlobalAPITBManager api = GlobalAPITB.getAPI();
+
+TextFormatter module = api.getTextFormatterModule();
+
+ColorFormatter colorFormatter = module.getColorFormatter();
+        
+Color color = colorFormatter.getColor("red");
+```
