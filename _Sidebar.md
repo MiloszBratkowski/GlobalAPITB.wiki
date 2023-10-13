@@ -19,4 +19,5 @@
     * [PlayerManager](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Server-Functions/#playermanager)
     * [BasicMethods](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Server-Functions/#basicmethods)
     * [ServerMethods](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Server-Functions/#servermethods)
-  * [Text Formatter](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Text-Formatter/#api)
+  * [Text Formatter](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Text-Formatter/#api):
+    * [Color Formatter](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Text-Formatter/#colorformatter)
