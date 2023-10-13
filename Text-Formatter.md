@@ -59,3 +59,17 @@ ColorFormatter colorFormatter = module.getColorFormatter();
 String message = "#FFAA00This message &5is colored #AAAAAAby different &1coloring #{red} types.";
 String colored = colorFormatter.addColors(message);
 ```
+
+To remove all color formatting and return only text, use `removeAllColors(String)`. Example:
+```
+GlobalAPITBManager api = GlobalAPITB.getAPI();
+
+TextFormatter module = api.getTextFormatterModule();
+
+ColorFormatter colorFormatter = module.getColorFormatter();
+
+String message = "#FFAA00This message &5is colored #AAAAAAby different &1coloring #{red} types.";
+String colored = colorFormatter.addColors(message);
+        
+String rawMessage = colorFormatter.removeAllColors(colored);
+```
