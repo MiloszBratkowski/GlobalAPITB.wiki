@@ -35,6 +35,7 @@ Methods :
 | playerManager.removeAllColors(String) | String| Remove all colors from text.   |  
 | playerManager.getColor(String) | Color| Get Java Color by color name.   | 
 
+\
 To change a message that contains hexadecimal color formatting to color character formatting, use the `hexToColor(String)` function. As a String argument, provide the message to format.
 Example:
 ```
@@ -44,10 +45,11 @@ TextFormatter module = api.getTextFormatterModule();
 
 ColorFormatter colorFormatter = module.getColorFormatter();
 
-String message = "#FFAA00GOLDEN APPLE #555555[NORMAL]";
+String message = "&#FFAA00GOLDEN APPLE &#555555[NORMAL]";
 String formatted = colorFormatter.hexToColor(message); //Output: §6GOLDEN APPLE §8[NORMAL]
 ```
-
+\
+\
 If you want to color a message that is written in both hexadecimal style and color character mode, use `addColors(String)`. This function converts the hex to a color character and then colors the message. As color character use & (AND). Example:
 ```
 GlobalAPITBManager api = GlobalAPITB.getAPI();
@@ -56,10 +58,11 @@ TextFormatter module = api.getTextFormatterModule();
 
 ColorFormatter colorFormatter = module.getColorFormatter();
 
-String message = "#FFAA00This message &5is colored #AAAAAAby different &1coloring #{red} types.";
+String message = "&#55FFFFThis message &5is colored &#AAAAAAby different &1coloring &etypes.";
 String colored = colorFormatter.addColors(message);
 ```
-
+\
+\
 To remove all color formatting and return only text, use `removeAllColors(String)`. Example:
 ```
 GlobalAPITBManager api = GlobalAPITB.getAPI();
@@ -68,12 +71,13 @@ TextFormatter module = api.getTextFormatterModule();
 
 ColorFormatter colorFormatter = module.getColorFormatter();
 
-String message = "#FFAA00This message &5is colored #AAAAAAby different &1coloring #{red} types.";
+String message = "&#55FFFFThis message &5is colored &#AAAAAAby different &1coloring &etypes.";
 String colored = colorFormatter.addColors(message);
         
 String rawMessage = colorFormatter.removeAllColors(colored);
 ```
-
+\
+\
 To get Java Color by color name use `getColor(String)`. Example:
 ```
 GlobalAPITBManager api = GlobalAPITB.getAPI();
