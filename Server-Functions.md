@@ -133,9 +133,11 @@ Get submodule:\
 `BasicMethods basicMethods = module.getBasicMethods();`
 
 Methods : 
-| Method                         | Returning value| Description                 |
-|--------------------------------|----------------|-----------------------------|  
-| basicMethods.isInteger(String) | boolean        | Check if String is integer  |  
+| Method                                                    | Returning value| Description                           |
+|-----------------------------------------------------------|----------------|---------------------------------------|  
+| basicMethods.isInteger(String)                            | boolean        | Check if String is integer            |  
+| basicMethods.copyPartialMatches(String, List, Collection) | Collection     | Method from org.bukkit.util.StringUtil|  
+| basicMethods.startsWithIgnoreCase(String, String)         | boolean        | Method from Check if String is integer|  
 
 Method `isInteger(String)` full code example:
 ```
@@ -148,6 +150,8 @@ if (basicMethods.isInteger("123")) {
    Bukkit.getLogger().info("This is a number!");
 }
 ```
+
+`copyPartialMatches(String, List, Collection)` and `basicMethods.startsWithIgnoreCase(String, String)` are the same as in Bukkit, look in [StrinUtil JavaDocs](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/util/StringUtil.html).
 
 ***
 ### ServerMethods
