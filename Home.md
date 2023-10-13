@@ -16,7 +16,7 @@ Basic informations (main command, permission, module list) are in the [README](h
 **Modules:**
 * [Global Network](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Global-Network)
 * [Server Functions](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Server-Functions)
-* Text Formatter
+* [Text Formatter](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Text-Formatter)
 
 **API:** 
 * [Get API](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Get-API)
@@ -28,4 +28,5 @@ Basic informations (main command, permission, module list) are in the [README](h
     * [PlayerManager](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Server-Functions/#playermanager)
     * [BasicMethods](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Server-Functions/#basicmethods)
     * [ServerMethods](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Server-Functions/#servermethods)
-  * Text Formatter
+  * [Text Formatter](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Text-Formatter/#api):
+    * [Color Formatter](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Text-Formatter/#colorformatter)
