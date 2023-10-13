@@ -61,6 +61,9 @@ ColorFormatter colorFormatter = module.getColorFormatter();
 String message = "&#55FFFFThis message &5is colored &#AAAAAAby different &1coloring &etypes.";
 String colored = colorFormatter.addColors(message);
 ```
+Output: \
+![Colored message](https://github.com/MiloszBratkowski/GlobalAPITB/blob/master/src/main/resources/colored.PNG)
+
 \
 \
 To remove all color formatting and return only text, use `removeAllColors(String)`. Example:
@@ -76,6 +79,9 @@ String colored = colorFormatter.addColors(message);
         
 String rawMessage = colorFormatter.removeAllColors(colored);
 ```
+Output: \
+![RAW message](https://github.com/MiloszBratkowski/GlobalAPITB/blob/master/src/main/resources/raw.PNG)
+
 \
 \
 To get Java Color by color name use `getColor(String)`. Example:
