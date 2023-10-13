@@ -48,7 +48,7 @@ String message = "#FFAA00GOLDEN APPLE #555555[NORMAL]";
 String formatted = colorFormatter.hexToColor(message); //Output: §6GOLDEN APPLE §8[NORMAL]
 ```
 
-If you want to color a message that is written in both hexadecimal style and color character mode, use `addColors(String)`. This function converts the hex to a color character and then colors the message. Example:
+If you want to color a message that is written in both hexadecimal style and color character mode, use `addColors(String)`. This function converts the hex to a color character and then colors the message. As color character use & (AND). Example:
 ```
 GlobalAPITBManager api = GlobalAPITB.getAPI();
 
