@@ -30,10 +30,10 @@ Get submodule:\
 Methods : 
 | Method                    | Returning value| Description                                             |
 |---------------------------|----------------|---------------------------------------------------------| 
-| playerManager.hexToColor(String) | String| Replace hex codes to standard color codes.   |   
-| playerManager.addColors(String) | String| Generate bukkit colored text by color codes.  |  
-| playerManager.removeAllColors(String) | String| Remove all colors from text.   |  
-| playerManager.getColor(String) | Color| Get Java Color by color name.   | 
+| colorFormatter.hexToColor(String) | String| Replace hex codes to standard color codes.   |   
+| colorFormatter.addColors(String) | String| Generate Bukkit colored text by color codes.  |  
+| colorFormatter.removeAllColors(String) | String| Remove all colors from text.   |  
+| colorFormatter.getColor(String) | Color| Get Java Color by color name.   | 
 
 \
 To change a message that contains hexadecimal color formatting to color character formatting, use the `hexToColor(String)` function. As a String argument, provide the message to format.
