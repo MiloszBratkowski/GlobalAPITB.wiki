@@ -114,7 +114,14 @@ To transform coded message to TextComponent (it can be send by `p.spigot().sendM
 
 Coding message structure:
 All structures are between used char designation and `{`, `}`, ex. : `%{ ... }%`
+In structure you can add: 
+ * text:"something" - message displayed on chat
+ * hover:"text:something" - display message above, after hover on text
+ * click:"run:/command" - run /command after click on text
+ * click:"suggest:/command" - suggest /command in command line after click on text
+ * click:"url:www.site.pl" - open url after click on text
 
+To separate individual structure elements, use `|`, ex. `%{text:"JOIN MY DISCORD"|hover:"text:GOOD DECISION :D"|click:"run:/discord"}%`.
 
 Example:
 ```
@@ -122,54 +129,28 @@ GlobalAPITBManager api = GlobalAPITB.getAPI();
 
 TextFormatter module = api.getTextFormatterModule();
 
-ColorFormatter colorFormatter = module.getColorFormatter();
-
-String message = "&#FFAA00GOLDEN APPLE &#555555[NORMAL]";
-String formatted = colorFormatter.hexToColor(message); //Output: §6GOLDEN APPLE §8[NORMAL]
-```
-\
-\
-If you want to color a message that is written in both hexadecimal style and color character mode, use `addColors(String)`. This function converts the hex to a color character and then colors the message. As color character use & (AND). Example:
-```
-GlobalAPITBManager api = GlobalAPITB.getAPI();
-
-TextFormatter module = api.getTextFormatterModule();
-
-ColorFormatter colorFormatter = module.getColorFormatter();
-
-String message = "&#55FFFFThis message &5is colored &#AAAAAAby different &1coloring &etypes.";
-String colored = colorFormatter.addColors(message);
-```
-Output: \
-![Colored message](https://github.com/MiloszBratkowski/GlobalAPITB/blob/master/src/main/resources/colored.PNG)
-
-\
-\
-To remove all color formatting and return only text, use `removeAllColors(String)`. Example:
-```
-GlobalAPITBManager api = GlobalAPITB.getAPI();
-
-TextFormatter module = api.getTextFormatterModule();
-
-ColorFormatter colorFormatter = module.getColorFormatter();
-
-String message = "&#55FFFFThis message &5is colored &#AAAAAAby different &1coloring &etypes.";
-String colored = colorFormatter.addColors(message);
+InteractiveMessage interactiveMessage = module.getInteractiveMessage();
         
-String rawMessage = colorFormatter.removeAllColors(colored);
+TextComponent component = interactiveMessage.transformMessage("%{text:\"JOIN MY DISCORD\"|hover:\"text:GOOD DECISION :D\"|click:\"run:/discord\"}%");
 ```
-Output: \
-![RAW message](https://github.com/MiloszBratkowski/GlobalAPITB/blob/master/src/main/resources/raw.PNG)
 
-\
-\
-To get Java Color by color name use `getColor(String)`. Example:
+To automatically adapt the message to the Minecraft version (checks whether spigot accepts interactive messages, if it doesn't send plain text) and send it to players, use `endMessage(CommandSender, String)`.
+
+Example (with ColorFormatter :D):
 ```
 GlobalAPITBManager api = GlobalAPITB.getAPI();
 
 TextFormatter module = api.getTextFormatterModule();
 
+InteractiveMessage interactiveMessage = module.getInteractiveMessage();
 ColorFormatter colorFormatter = module.getColorFormatter();
-        
-Color color = colorFormatter.getColor("red");
+
+String mainMessage = colorFormatter.addColors("&bJOIN MY DISCORD!");
+String hoverMessage = colorFormatter.addColors("&eDon't be a &6DUCK, &ego!");
+
+String coded = "%{text:\""+mainMessage+"\"|hover:\"text:"+hoverMessage+"\"|click:\"run:/discord\"}%";
+
+interactiveMessage.sendMessage(player, coded);
 ```
+
+
