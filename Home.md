@@ -21,12 +21,13 @@ Basic informations (main command, permission, module list) are in the [README](h
 **API:** 
 * [Get API](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Get-API)
 * Modules:
-  * [Global Network](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Global-Network/#api):
+  * [GlobalNetwork](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Global-Network/#api):
     * [sendingdata](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Global-Network/#1-sending-data) 
     * [receiving data](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Global-Network/#2-receiving-data) 
-  * [Server Functions](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Server-Functions/#api):
+  * [ServerFunctions](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Server-Functions/#api):
     * [PlayerManager](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Server-Functions/#playermanager)
     * [BasicMethods](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Server-Functions/#basicmethods)
     * [ServerMethods](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Server-Functions/#servermethods)
-  * [Text Formatter](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Text-Formatter/#api):
-    * [Color Formatter](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Text-Formatter/#colorformatter)
+  * [TextFormatter](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Text-Formatter/#api):
+    * [ColorFormatter](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Text-Formatter/#colorformatter)
+    * [InteractiveMessage](https://github.com/MiloszBratkowski/GlobalAPITB/wiki/Text-Formatter#interactivemessage)
