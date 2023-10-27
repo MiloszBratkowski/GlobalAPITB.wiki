@@ -134,7 +134,7 @@ InteractiveMessage interactiveMessage = module.getInteractiveMessage();
 TextComponent component = interactiveMessage.transformMessage("%{text:\"JOIN MY DISCORD\"|hover:\"text:GOOD DECISION :D\"|click:\"run:/discord\"}%");
 ```
 
-To automatically adapt the message to the Minecraft version (checks whether spigot accepts interactive messages, if it doesn't send plain text) and send it to players, use `endMessage(CommandSender, String)`.
+To automatically adapt the message to the Minecraft version (checks whether spigot accepts interactive messages, if it doesn't send plain text) and send it to players, use `sendMessage(CommandSender, String)`.
 
 Example (with ColorFormatter :D):
 ```
