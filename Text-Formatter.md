@@ -153,7 +153,12 @@ String coded = "%{text:\""+mainMessage+"\"|hover:\"text:"+hoverMessage+"\"|click
 interactiveMessage.sendMessage(player, coded);
 ```
 
-Result in console: ![console result](https://github.com/MiloszBratkowski/GlobalAPITB/blob/master/src/main/resources/console.PNG) \
-Result in minecraft 1.9: ![minecraft 1.9](https://github.com/MiloszBratkowski/GlobalAPITB/blob/master/src/main/resources/on19.png) \
-Result in minecraft 1.12.2: ![minecraft 1.12.2](https://github.com/MiloszBratkowski/GlobalAPITB/blob/master/src/main/resources/on12.png) \
+Result in console: \
+![console result](https://github.com/MiloszBratkowski/GlobalAPITB/blob/master/src/main/resources/console.PNG) \
+
+Result in minecraft 1.9: \
+![minecraft 1.9](https://github.com/MiloszBratkowski/GlobalAPITB/blob/master/src/main/resources/on19.png) \
+
+Result in minecraft 1.12.2: \
+![minecraft 1.12.2](https://github.com/MiloszBratkowski/GlobalAPITB/blob/master/src/main/resources/on12fix.png) \
 
